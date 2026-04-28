@@ -74,4 +74,5 @@ namespace :settings do
   resources :sessions, only: [:destroy]
   resources :featured_tags, only: [:index]
   resources :login_activities, only: [:index]
+  resources :identities, only: [:index, :destroy], path: 'oauth_login'
 end
